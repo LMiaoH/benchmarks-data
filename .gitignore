@@ -1,0 +1,4 @@
+# 650.vid 大模型文件，超过 GitHub 100MB 限制，不进入 Git
+600.workflows/650.vid/frozen_inference_graph.pb
+600.workflows/650.vid/faster_rcnn_resnet50_coco_2018_01_28.tar.gz
+600.workflows/650.vid/faster_rcnn_resnet50_coco_2018_01_28/
